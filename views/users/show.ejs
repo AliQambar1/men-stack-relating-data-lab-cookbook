@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= user.username %>'s Pantry</title>
+</head>
+<body>
+  <%- include('../partials/_navbar.ejs') %>
+  <h1><%= user.username %>'s Pantry</h1>
+
+  <ul>
+    <% user.pantry.forEach(food => { %>
+      <li><%= food.name %> - <%= food.category %></li>
+    <% }) %>
+  </ul>
+
+  <a href="/users">Back to Community</a>
+</body>
+</html>
